@@ -1,0 +1,42 @@
+/* Center full page background */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background: #f6f8fa;
+}
+
+/* Card styling */
+.login-card {
+    border-top: 3px solid #24a0d9;
+    border-radius: 12px;
+    background-color: #fff;
+    padding: 30px 20px;
+    box-shadow: 0 6px 20px rgba(21, 3, 131, 0.1);
+    width: 340px;
+    height:  200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo styling */
+.logo-container {
+    text-align: center;
+    margin-bottom: 30px; /* space between logo and button */
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+/* Google button wrapper: center it under logo */
+.google-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
