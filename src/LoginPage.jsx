@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import "./LoginPage.css";
+import "./loginPage.css";
 
 export default function LoginPage({ onSuccess }) {
   const googleBtnRef = useRef();
